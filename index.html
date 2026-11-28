@@ -6,13 +6,13 @@
     <title>NewStoreforU</title>
   </head>
   <body>
-    <section class="container mx-auto px-5 sm:px-0">
+    <section class="border-2 border-red-600 container mx-auto md:px-5 px-0">
       <nav
-        class="flex flex-col lg:justify-between lg:flex-row items-center px-7 border-b border-gray-500 pb-2"
+        class="flex flex-col lg:justify-between lg:flex-row items-center px-2 md:px-7 border-2 border-gray-500 pb-2"
       >
-        <div class="flex items-center">
+        <div class="border-2 border-blue-600 flex items-center">
           <div
-            class="w-10 h-10 bg-linear-to-r from-pink-700 to-blue-600 rounded-full"
+            class="h-7 w-7 sm:w-10 sm:h-10 bg-linear-to-r from-pink-700 to-blue-600 rounded-full"
           ></div>
           <h1
             class="text-lg font-extrabold text-gray-500 ml-2 hover:tracking-wider hover:text-gray-700"
@@ -20,7 +20,9 @@
             <a href="">Logoh</a>
           </h1>
         </div>
-        <div class="space-x-3 mt-4 lg:mt-0">
+        <div
+          class="border-2 border-red-600 hidden sm:block space-x-3 mt-4 lg:mt-0"
+        >
           <a href="" class="hover:text-blue-600 hover:text-lg">Home</a>
           <a href="" class="hover:text-blue-600 hover:text-lg">Shop</a>
           <a href="" class="hover:text-blue-600 hover:text-lg">Blog</a>
@@ -36,17 +38,23 @@
         class="mt-20 flex justify-center flex-col text-center md:text-start md:flex-row md:justify-between items-center py-2 px-8"
       >
         <div class="">
-          <p class="text-4xl lg:text-5xl text-gray-700 tracking-wide pb-3">
+          <p
+            class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-gray-700 tracking-wide pb-3"
+          >
             Some Catchy Title Here
           </p>
-          <p class="uppercase text-gray-600 tracking-wider">
+          <p
+            class="text-xs sm:text-lg mb-2 uppercase text-gray-600 tracking-wider"
+          >
             Our brand tagline goes here.
           </p>
-          <p class="uppercase text-gray-600 tracking-wider text-sm mb-4">
+          <p
+            class="text-xs sm:text-lg uppercase text-gray-600 tracking-wider mb-4"
+          >
             Our brand motto goes here.
           </p>
           <button
-            class="py-3 lg:py-5 px-8 lg:px-10 bg-linear-to-r from-red-600 to-blue-800 text-lg drop-shadow-xl shadow-cyan-950 rounded-full font-bold text-gray-200 cursor-pointer mb-10"
+            class="py-1 lg:py-5 px-8 lg:px-10 bg-linear-to-r from-red-600 to-blue-800 text-sm sm:text-lg drop-shadow-xl shadow-cyan-950 rounded-full font-bold text-gray-200 cursor-pointer mb-10"
           >
             shop now
           </button>
@@ -55,30 +63,32 @@
           <img src="public/images/hero-img.svg" class="" alt="" />
         </div>
       </header>
-      <main class="mt-24 px-5 md:px-0">
+      <main class="border-2 border-red-600 mt-24 px-0 sm:px-5 md:px-0">
         <section
-          class="flex p-5 justify-between items-center mb-6 border-b border-gray-300"
+          class="border-2 border-blue-600 flex p-1 sm:p-5 justify-between items-center mb-6"
         >
-          <p class="text-2xl md:text-3xl">Men's Collection</p>
-          <a href="" class="text-lg md:text-xl hover:text-purple-950"
+          <p class="text-sm sm:text-2xl md:text-3xl">Men's Collection</p>
+          <a href="" class="text-sm sm:text-lg md:text-xl hover:text-purple-950"
             >View All →
           </a>
         </section>
         <section
-          class="mb-12 p-5 grid sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-x-7 gap-y-5"
+          class="border-2 border-blue-600 mb-12 p-1 sm:p-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-x-7 gap-y-5"
         >
           <!-- ========= 01 =========-->
           <div
-            class="rounded-xl overflow-hidden pb-6 shadow-gray-500 shadow-lg"
+            class="rounded-lg sm:rounded-xl overflow-hidden pb-8 sm:pb-6 shadow-gray-500 shadow-lg"
           >
             <img
               src="public/images/products/men/product1.jpg"
               alt="product-1"
-              class="w-full h-2/3 sm:h-1/2 lg:h-80 object-cover mb-4"
+              class="w-full h-80 sm:h-1/2 lg:h-80 object-cover mb-4"
             />
             <div class="px-4">
-              <p class="text-gray-800 font-bold">Mens T-Shirt</p>
-              <div class="my-4 flex space-x-2">
+              <p class="text-gray-800 text-xs sm:text-sm font-bold">
+                Mens T-Shirt
+              </p>
+              <div class="my-2 sm:my-4 flex space-x-2">
                 <div
                   class="bg-black shadow-lg shadow-gray-400 w-5 h-5 rounded-full"
                 ></div>
@@ -138,16 +148,18 @@
           </div>
           <!-- ======== 02 ===========-->
           <div
-            class="rounded-xl overflow-hidden pb-6 shadow-gray-500 shadow-lg"
+            class="rounded-xl overflow-hidden pb-8 sm:pb-6 shadow-gray-500 shadow-lg"
           >
             <img
               src="public/images/products/men/product2.jpg"
               alt="product-1"
-              class="w-full h-2/3 sm:h-1/2 lg:h-80 object-cover mb-4"
+              class="w-full h-80 sm:h-1/2 lg:h-80 object-cover mb-4"
             />
             <div class="px-4">
-              <p class="text-gray-800 font-bold">Slim Khaki Tousers</p>
-              <div class="my-4 flex space-x-2">
+              <p class="text-gray-800 text-xs sm:text-sm font-bold">
+                Slim Khaki Tousers
+              </p>
+              <div class="my-2 sm:my-4 flex space-x-2">
                 <div
                   class="bg-black shadow-lg shadow-gray-400 w-5 h-5 rounded-full"
                 ></div>
